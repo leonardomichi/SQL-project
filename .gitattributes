@@ -1,0 +1,2 @@
+# Mostra SQL come linguaggio del repository
+*.sql linguist-detectable=true
